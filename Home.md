@@ -16,7 +16,7 @@ Incipio est un projet qui vise à bâtir un [ERP](http://fr.wikipedia.org/wiki/P
 
 ## Documentation Utilisateur
 
-> Lire la [[documentation utilisateur|User/Home]]
+> Lire la [[documentation utilisateur|http://wiki.incipio.fr]]
 
 ## Installation sur un serveur dédié
 
