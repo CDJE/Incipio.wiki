@@ -1,6 +1,6 @@
 * phpStorm for Symfony
 * pre-commit hook
-* git conventions
+* article git, conventions, best practices, config - local ou global, alias
 * bash autocomplete
 * aliases
 * symfony command autocomplete
