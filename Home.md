@@ -14,14 +14,19 @@ Incipio est un projet qui vise à bâtir un [ERP](http://fr.wikipedia.org/wiki/P
 
 ---
 
+## Roadmap
+
+* [Milestones](https://github.com/CDJE/Incipio/milestones)
+* [Board Waffle](https://waffle.io/CDJE/Incipio)
+
 ## Documentation Utilisateur
 
-> Lire la [[documentation utilisateur|http://wiki.incipio.fr]]
+Lire la [[documentation utilisateur|http://wiki.incipio.fr]]
 
-## Installation sur un serveur dédié
+## Déploiement de l'application
 
-> Lire les [[notes sur l'installation|Install/Home]]
+Lire les [[notes sur l'installation|Install/Home]]
 
 ## Documentation développeur
 
-> Contribuez au projet : Lire la [[documentation développeur|Dev/Home]]
+Contribuez au projet : Lire la [[documentation développeur|Dev/Home]]
