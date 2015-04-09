@@ -8,6 +8,8 @@ If you are not used to this kind of workflow, do not worry, everything is detail
 
 Nothing easier than that: go to https://github.com/CDJE/Incipio and then clic on the **fork** button ;)
 
+For more, check this [GitHub guide: forking projects](https://guides.github.com/activities/forking/).
+
 ## Keep your fork up to date
 
 First, clone your fork!
@@ -34,6 +36,8 @@ That's it! Now, if you wish to update your repository, you can do:
 
 * `git fetch upstream`: get the updates from the original repository.
 * `git fetch origin`: get the updates of your remote repository (the fork).
+
+Source: [GitHub: syncing a fork](https://help.github.com/articles/syncing-a-fork/)
 
 ## Develop
 
