@@ -29,4 +29,4 @@ Lire les [[notes sur l'installation|Install/Home]]
 
 ## Documentation développeur
 
-Contribuez au projet : Lire la [[documentation développeur|Hacker guide]
+Contribuez au projet : Lire la [[documentation développeur|hacker guide]]
