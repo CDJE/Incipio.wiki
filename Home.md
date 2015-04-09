@@ -3,7 +3,7 @@
 ## Roadmap
 
 * [Milestones](https://github.com/CDJE/Incipio/milestones)
-* [Board Waffle](https://waffle.io/CDJE/Incipio)
+* [Waffle Board](https://waffle.io/CDJE/Incipio)
 
 ## Documentations
 
