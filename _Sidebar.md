@@ -1,5 +1,7 @@
 # Hacker guide
 
+This guide is here to provide you the guidelines to contribute to the project.
+
 1. [Git workflow](https://github.com/CDJE/Incipio/wiki/Git-workflow)
 2. [Dev VM](https://github.com/CDJE/Incipio/tree/dev-env)
 3. [Configure your environment](https://github.com/CDJE/Incipio/wiki/Dev-tools)
