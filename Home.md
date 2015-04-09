@@ -7,6 +7,6 @@
 
 ## Documentations
 
-* [[Documentation utilisateur|http://wiki.incipio.fr]].
-* [[Notes sur l'installation|Install/Home]].
-* [[Documentation développeur|hacker guide]].
+* [[Documentation utilisateur|http://wiki.incipio.fr]]
+* [[Notes sur l'installation|Install/Home]]
+* [[Documentation développeur|hacker guide]]
