@@ -6,3 +6,4 @@ This guide is here to provide you the guidelines to contribute to the project.
 2. [Dev VM](https://github.com/CDJE/Incipio/tree/dev-env)
 3. [Configure your environment](https://github.com/CDJE/Incipio/wiki/Dev-tools)
 4. [Project coding guidelines](https://github.com/CDJE/Incipio/wiki/Coding-guidelines)
+5. [API Documentation](https://github.com/CDJE/Incipio/wiki/API-documentation)
