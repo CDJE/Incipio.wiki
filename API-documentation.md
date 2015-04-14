@@ -64,7 +64,7 @@ What the ****?!! Hey no panic! See the `@vocab` property? It tells you that what
 
 From it we can see that the `ConstraintViolationList` has `ConstraintViolation` properties, which is itself describe in this `vocab` file. Tedious? Hell yeah! That's why you can use [HydraConsole](https://github.com/lanthaler/HydraConsole), it does the job for you!
 
-Still, if you are looking for the details of a class, in our case, start to look in the `vocab` first.
+Still, if you are looking for the details of a class, in our case, start to look in the `vocab` first. If you do not like it, you can try to look the phpDoc.
 
 ## Filters
 
