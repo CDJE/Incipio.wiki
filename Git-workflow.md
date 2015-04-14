@@ -86,4 +86,10 @@ Now repush your work. You will probably need to do a force push.
 
 Good! Now you can do a **pull request** with the original repository on the `dev` branch (`CDJE:dev`) as a `base` and your fork branch as `HEAD` (`yourNameSpace:featureName`).
 
+# For more
+
+* [Learn Git with pcottle](http://pcottle.github.io/learnGitBranching/?demo)
+* [Bien utiliser `git merge` et `git rebase`](http://www.git-attitude.fr/2014/05/04/bien-utiliser-git-merge-et-rebase/)
+* [Getting solid at `git rebase` and `git merge`](https://medium.com/@porteneuve/getting-solid-at-git-rebase-vs-merge-4fa1a48c53aa)
+
 Good coding!
