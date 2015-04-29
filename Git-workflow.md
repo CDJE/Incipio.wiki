@@ -10,6 +10,8 @@ Nothing easier than that: go to https://github.com/CDJE/Incipio and then clic on
 
 For more, check this [GitHub guide: forking projects](https://guides.github.com/activities/forking/).
 
+![Fork GitHub](https://help.github.com/assets/images/site/fork-a-repo.gif)
+
 ## Keep your fork up to date
 
 First, clone your fork!
@@ -43,7 +45,7 @@ Source: [GitHub: syncing a fork](https://help.github.com/articles/syncing-a-fork
 
 It is highly recommended to use the development environment provided to develop. If you want more information on it, check [this link](https://github.com/CDJE/Incipio/tree/dev-env).
 
-If you wish to properly keep your fork up to date, do not touch the original branches like `master` and `dev`!
+If you wish to properly keep your fork up to date, do not touch the original branches like `master`!
 
 Now let's start. It is assumed that your repository is up to date. Create your branch `featureName` (the branch name has really no importance, you will be the only one to use it) from the `dev` branch:
 
@@ -91,5 +93,10 @@ Good! Now you can do a **pull request** with the original repository on the `dev
 * [Learn Git with pcottle](http://pcottle.github.io/learnGitBranching/?demo)
 * [Bien utiliser `git merge` et `git rebase`](http://www.git-attitude.fr/2014/05/04/bien-utiliser-git-merge-et-rebase/)
 * [Getting solid at `git rebase` and `git merge`](https://medium.com/@porteneuve/getting-solid-at-git-rebase-vs-merge-4fa1a48c53aa)
+
+Last be not the least, if you feel uncomfortable with Git in command lines, checkout:
+
+* [Git GUI clients](http://git-scm.com/downloads/guis)
+* [ungit](https://github.com/FredrikNoren/ungit)
 
 Good coding!
