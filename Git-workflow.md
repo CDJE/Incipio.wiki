@@ -41,7 +41,7 @@ Source: [GitHub: syncing a fork](https://help.github.com/articles/syncing-a-fork
 
 ## Develop
 
-It is highly recommended to use the development environment provided to develop. If you want more information on it, check [this link](https://github.com/CDJE/Incipio/tree/setup-environment).
+It is highly recommended to use the development environment provided to develop. If you want more information on it, check [this link](https://github.com/CDJE/Incipio/tree/dev-env).
 
 If you wish to properly keep your fork up to date, do not touch the original branches like `master` and `dev`!
 
