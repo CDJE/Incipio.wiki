@@ -96,6 +96,63 @@ url?filter[where][property][op]=value
 
 where `property` is the name of the property, `op` the operator and `value` takes the value wished (case sensitive). The value is by default a `string`. If you wish to test a `boolean` value, test it against `0` (`false`) or `1` (`true`) - of course if the property is a number, it will be tested against a number and not against a boolean value! A null value is equaled to `0` (`false`).
 
+#### Operators
+
+| Operator | Description |
+|----------|:-------------|
+| and | Logical AND operator |
+| or | Logical OR operator |
+| gt, gte | Numerical greater than (>); greater than or equal (>=). Valid only for numerical and date values. For Geopoint values, the units are in miles by default. See Geopoint for more information. |
+| lt, lte | Numerical less than (<); less than or equal (<=). Valid only for numerical and date values. For geolocation values, the units are in miles by default. See Geopoint for more information. |
+| between | True if the value is between the two specified values: greater than or equal to first value and less than or equal to second value. For geolocation values, the units are in miles by default. See Geopoint for more information. |
+| inq, nin | In / not in an array of values. |
+| near | For geolocations, return the closest points, sorted in order of distance.  Use with limit to return the n closest points. |
+| neq | Not equal (!=) |
+| like, nlike | LIKE / NOT LIKE operators for use with regular expressions. The regular expression format depends on the backend data source. |
+
+##### And & Or
+
+Example: find all entities for which `title` equal to `'My Post'` and `content` to `Hello`.
+
+REST syntax:
+
+`?filter[where][and][0][title]=My%20Post&filter[where][and][1][content]=Hello`
+
+And behind the scene will generate the following array for the `query parameter`:
+
+```php
+[ 'filter' => [
+    'where' => [
+        'and' => [
+            'title'   => 'My Post',
+            'content' => 'Hello'
+        ]
+    ]
+]
+````
+
+Note: the `[0]` and `[1]` are not mandatory. You can use `[]`. However, if you do so, the order does matter.
+
+**Example**: logical expression: `(field1 === 'foo' && field2 === 'bar') || 'field1' === 'morefoo')`.
+
+REST syntax:
+
+`?filter[where][or][0][and][0][field1]=foo&filter[where][or][0][and][1][field2]=bar&filter[where][or][1][field1]=morefoo`
+
+```php
+[ 'filter' => [
+    'where' => [
+        'or' => [
+            'and' => [
+                'field1' => 'foo',
+                'field2' => 'bar'
+            ],
+            'field1' => 'morefoo'
+        ]
+    ]
+]
+````
+
 ## Fields validation
 
 When you try to update or create a resource, some constraints may be applied to the form. In this case, a `400` response is returned with a `ConstraintViolationList` entity. All violations are found in the `violations` property and each object are an instance of `ConstraintViolation` (cf. `vocab`).
