@@ -105,12 +105,10 @@ where `property` is the name of the property, `op` the operator and `value` take
 | gt, gte | Numerical greater than (>); greater than or equal (>=). Valid only for numerical and date values. For Geopoint values, the units are in miles by default. See Geopoint for more information. |
 | lt, lte | Numerical less than (<); less than or equal (<=). Valid only for numerical and date values. For geolocation values, the units are in miles by default. See Geopoint for more information. |
 | between | True if the value is between the two specified values: greater than or equal to first value and less than or equal to second value. For geolocation values, the units are in miles by default. See Geopoint for more information. |
-| inq, nin | In / not in an array of values. |
-| near | For geolocations, return the closest points, sorted in order of distance.  Use with limit to return the n closest points. |
 | neq | Not equal (!=) |
 | like, nlike | LIKE / NOT LIKE operators for use with regular expressions. The regular expression format depends on the backend data source. |
 
-##### And & Or
+##### `and`/`or`
 
 Example: find all entities for which `title` equal to `'My Post'` and `content` to `Hello`.
 
@@ -152,6 +150,24 @@ REST syntax:
     ]
 ]
 ````
+
+##### `gt(e)`/`lt(e)`
+
+Example: the following query returns all instances of the employee entity using a where filter that specifies a date property after (greater than) the specified date:
+
+REST syntax:
+
+`/employees?filter[where][date][gt]=2014-04-01T18:30:00.000Z`
+
+The date value may be simplified. The format does not really matter but keep in mind that behind it, the value retrieved is instantiated as a `\DateTime` with the default timezone of the application.
+
+#### `between`
+
+Example of between operator: `filter[where][price][between][0]=0&filter[where][price][between][1]=7`.
+
+#### `like`/`nlike`
+
+The like and nlike (not like) operators enable you to match SQL regular expressions.
 
 ## Fields validation
 
