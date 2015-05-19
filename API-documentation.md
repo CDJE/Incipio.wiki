@@ -1,6 +1,6 @@
-The API is based on [DunglasJsonLdBundle][1] to generate a beautiful JSON-LD REST API with Hydra markups, if you do not know what it is about, check the bundle documentation it provides all the necessary links :).
+The API is based on [DunglasApiBundle][1] to generate a beautiful JSON-LD REST API with Hydra markups, if you do not know what it is about, check the bundle documentation it provides all the necessary links :).
 
-The API follow the standard REST API guidelines, the specifications described bellow are more specific to a Symfony API or the use of the [DunglasJsonLdBundle][1] bundle.
+The API follow the standard REST API guidelines, the specifications described bellow are more specific to a Symfony API or the use of the [DunglasApiBundle][1] bundle.
 
 ## Contexts
 
@@ -78,10 +78,10 @@ Order filters are used to order **a collection** by properties in ascending or d
 
 Syntax:
 ```
-url?order[propName1]=value1&order[propName2]=value2&...
+url?filter[order][property]=<ASC|DESC>
 ```
 
-where `propNameX` is the name of the property and `valueX` takes the value `asc` or `desc` (case insensitive). The order of the order filters does matter: if we specify the filter `?order[name]=asc&order[id]=desc`, the result will be a collection ordered by `name` in ascending order and when some names are equal, ordered by `id` in descending order.
+where `property` is the name of the property and `ASC`, `DESC` the order value (case insensitive). **The order of the order filters is important**: if we specify the filter `?order[name]=asc&order[id]=desc`, the result will be a collection ordered by `name` in ascending order and when some names are equal, ordered by `id` in descending order.
 
 Of course it does not matter if another filter type is inserted between two order filters.
 
@@ -91,15 +91,13 @@ Where filters are used to filter a collection by applying a mask (making match s
 
 Syntax:
 ```
-url?propName1=value1&propName2=value2&...
+url?filter[where][property][op]=value
 ```
 
-where `propNameX` is the name of the property and `valueX` takes the value wished (case sensitive). The value is by default a `string`. If you wish to test a `boolean` value, test it against `0` (`false`) or `1` (`true`) - of course if the property is a number, it will be tested against a number and not against a boolean value! A null value is equaled to `0` (`false`).
-
-Of course it does not matter if another filter type is inserted between two where filters.
+where `property` is the name of the property, `op` the operator and `value` takes the value wished (case sensitive). The value is by default a `string`. If you wish to test a `boolean` value, test it against `0` (`false`) or `1` (`true`) - of course if the property is a number, it will be tested against a number and not against a boolean value! A null value is equaled to `0` (`false`).
 
 ## Fields validation
 
 When you try to update or create a resource, some constraints may be applied to the form. In this case, a `400` response is returned with a `ConstraintViolationList` entity. All violations are found in the `violations` property and each object are an instance of `ConstraintViolation` (cf. `vocab`).
 
-[1]: https://github.com/dunglas/DunglasJsonLdApiBundle
+[1]: https://github.com/dunglas/DunglasApiBundle
