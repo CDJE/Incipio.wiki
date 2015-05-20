@@ -12,6 +12,8 @@ Waffle comprend 5 colonnes :
 
 Le process est donc le suivant : tous les tickets sont regroupés dans "Backlog". Des sprints de 1 semaine sont organisés. Pour chaque sprint, une liste de tickets à traiter est décidé, ce qui compose la colonne "Ready". Lorsqu'en cours de traitement, les tickets passent de l'état "Ready" à "In progress". Une fois le ticket traité, il passe dans la colonne "Review" où il est doit être revu et validé par un collaborateur. Cette revue peut occasionner plusieurs itérations entre "Review" et "In progress". Une fois revue, le tout peut être placé dans "Done" qui est un état volatile signifiant que le ticket, traité sous forme de PR, est prêt à être mergé. Le merge master s'occcupe alors de merger la PR à la milestone correspondante.
 
+Ces sprints sont des micro itérations composant une milestone. Le planning de release des milestones est défini [ici](https://github.com/CDJE/Incipio/milestones).
+
 ### Règles
 
 Afin de garder une certaine rigueur dans le process et d'éviter d'être submergé, les règles suivantes doivent être respectées :
