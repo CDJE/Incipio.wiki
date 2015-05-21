@@ -1,11 +1,11 @@
 ## Table of contents
 
-[Fork Incipio](https://github.com/CDJE/Incipio/wiki/Git-workflow#fork-incipio)
-[Keep your fork up to date](https://github.com/CDJE/Incipio/wiki/Git-workflow#keep-your-fork-up-to-date)
-[Develop](https://github.com/CDJE/Incipio/wiki/Git-workflow#develop)
-[Submit your work](https://github.com/CDJE/Incipio/wiki/Git-workflow#submit-your-work)
-[Fore more](https://github.com/CDJE/Incipio/wiki/Git-workflow#for-more)
-[Sources](https://github.com/CDJE/Incipio/wiki/Git-workflow#sources)
+* [Fork Incipio](https://github.com/CDJE/Incipio/wiki/Git-workflow#fork-incipio)
+* [Keep your fork up to date](https://github.com/CDJE/Incipio/wiki/Git-workflow#keep-your-fork-up-to-date)
+* [Develop](https://github.com/CDJE/Incipio/wiki/Git-workflow#develop)
+* [Submit your work](https://github.com/CDJE/Incipio/wiki/Git-workflow#submit-your-work)
+* [Fore more](https://github.com/CDJE/Incipio/wiki/Git-workflow#for-more)
+* [Sources](https://github.com/CDJE/Incipio/wiki/Git-workflow#sources)
 
 ## Introduction
 
