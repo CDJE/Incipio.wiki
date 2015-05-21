@@ -96,6 +96,38 @@ url?filter[where][property][op]=value
 
 where `property` is the name of the property, `op` the operator and `value` takes the value wished (case sensitive). The value is by default a `string`. If you wish to test a `boolean` value, test it against `0` (`false`) or `1` (`true`) - of course if the property is a number, it will be tested against a number and not against a boolean value! A null value is equaled to `0` (`false`).
 
+#### Boolean values
+
+To refer to a boolean value at `false`, use `0` and not `false` as a value. The same way use `1` for `true`.
+
+Example: `url?filter[where][property][op]=1`
+
+#### Date values
+
+The date value is a date string format which must be understood by [`\DateTime`](http://php.net/manual/fr/datetime.construct.php).
+
+Example: `url?filter[where][property][op]=2015-04-28`
+
+#### Null values
+
+To search for value `null` just use `null`!
+
+Example: `url?filter[where][property][op]=null`
+
+Note: this feature has a drawback, it becomes impossible to search for a string value `"null"`.
+
+#### Empty values
+
+Careful here, an empty value for a REST API is not the same as an empty value in PHP. Indeed in PHP a value is empty if undefined, null or equivalent to `false`. For the API, and empty value is only the later:
+* for a string: `""`
+* for a number: `0`
+* for a date: invalid, will throw an error
+* for a boolean: `false`
+
+To search for an empty value just omit the value:
+
+Example: `url?filter[where][property][op]=` or `url?filter[where][property][op]` (the first one is builded as the second by your client).
+
 #### Operators
 
 | Operator | Description |
