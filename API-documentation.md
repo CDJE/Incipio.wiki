@@ -1,3 +1,9 @@
+## Table of Contents
+
+
+
+## Introduction
+
 The API is based on [DunglasApiBundle][1] to generate a beautiful JSON-LD REST API with Hydra markups, if you do not know what it is about, check the bundle documentation it provides all the necessary links :).
 
 The API follow the standard REST API guidelines, the specifications described bellow are more specific to a Symfony API or the use of the [DunglasApiBundle][1] bundle.
