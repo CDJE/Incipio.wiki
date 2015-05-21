@@ -100,3 +100,18 @@ Last be not the least, if you feel uncomfortable with Git in command lines, chec
 * [ungit](https://github.com/FredrikNoren/ungit)
 
 Good coding!
+
+# Sources
+
+* http://bocoup.com/weblog/git-workflows-for-successful-deployment/
+* https://www.lullabot.com/blog/article/git-best-practices-workflow-guidelines
+* http://www.codesimplicity.com/post/the-purpose-of-software/
+* http://scottchacon.com/2011/08/31/github-flow.html
+* http://nvie.com/posts/a-successful-git-branching-model/
+* http://www.kdgregory.com/index.php?page=scm.git
+* https://sandofsky.com/blog/git-workflow.html
+* http://blog.endpoint.com/2014/05/git-workflows-that-work.html
+* http://stackoverflow.com/questions/2428722/git-branch-strategy-for-small-dev-team
+* http://git-scm.com/book/en/v2/Git-Branching-Branching-Workflows
+* https://www.atlassian.com/git/tutorials/comparing-workflows/
+* http://invenio-software.org/wiki/Tools/Git/Workflow
