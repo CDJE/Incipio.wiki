@@ -1,3 +1,14 @@
+## Table of contents
+
+[Fork Incipio](https://github.com/CDJE/Incipio/wiki/Git-workflow#fork-incipio)
+[Keep your fork up to date](https://github.com/CDJE/Incipio/wiki/Git-workflow#keep-your-fork-up-to-date)
+[Develop](https://github.com/CDJE/Incipio/wiki/Git-workflow#develop)
+[Submit your work](https://github.com/CDJE/Incipio/wiki/Git-workflow#submit-your-work)
+[Fore more](https://github.com/CDJE/Incipio/wiki/Git-workflow#for-more)
+[Sources](https://github.com/CDJE/Incipio/wiki/Git-workflow#sources)
+
+## Introduction
+
 You do not have the rights to directly write on the project. Hence if you wish to push some code, the best thing to do is to **fork** the project. Once done, you will have a copy of the the repository [CDJE/Incipio](https://github.com/CDJE/Incipio) to your own namespace, with write access.
 
 On your fork, you can develop and do changes as you wish. We recommend you to do your modifications in separate branches so that you can keep the original branches up to date with the original repository.
@@ -88,7 +99,7 @@ Now repush your work. You will probably need to do a force push.
 
 Good! Now you can do a **pull request** with the original repository on the `dev` branch (`CDJE:dev`) as a `base` and your fork branch as `HEAD` (`yourNameSpace:featureName`).
 
-# For more
+## For more
 
 * [Learn Git with pcottle](http://pcottle.github.io/learnGitBranching/?demo)
 * [Bien utiliser `git merge` et `git rebase`](http://www.git-attitude.fr/2014/05/04/bien-utiliser-git-merge-et-rebase/)
@@ -101,7 +112,7 @@ Last be not the least, if you feel uncomfortable with Git in command lines, chec
 
 Good coding!
 
-# Sources
+## Sources
 
 * http://bocoup.com/weblog/git-workflows-for-successful-deployment/
 * https://www.lullabot.com/blog/article/git-best-practices-workflow-guidelines
