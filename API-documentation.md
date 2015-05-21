@@ -193,11 +193,11 @@ REST syntax:
 
 The date value may be simplified. The format does not really matter but keep in mind that behind it, the value retrieved is instantiated as a `\DateTime` with the default timezone of the application.
 
-#### `between`
+##### `between`
 
 Example of between operator: `filter[where][price][between][0]=0&filter[where][price][between][1]=7`.
 
-#### `like`/`nlike`
+##### `like`/`nlike`
 
 The like and nlike (not like) operators enable you to match SQL regular expressions.
 
