@@ -1,3 +1,9 @@
+# Roadmap
+
+1. [Process de développement](https://github.com/CDJE/Incipio/wiki/Development-Process)
+2. [Milestones](https://github.com/CDJE/Incipio/milestones)
+3. [Waffle Board](https://waffle.io/CDJE/Incipio)
+
 # Hacker guide
 
 This guide is here to provide you the guidelines to contribute to the project.
