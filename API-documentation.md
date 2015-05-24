@@ -119,7 +119,7 @@ where `property` is the name of the property, `op` the operator and `value` take
 
 To refer to a boolean value at `false`, use `0` and not `false` as a value. The same way use `1` for `true`.
 
-Example: `url?filter[where][property][op]=1`
+Example: `url?filter[where][booleanProperty]=1`
 
 #### Date values
 
