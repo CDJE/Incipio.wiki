@@ -1,15 +1,15 @@
 ## Table of contents
 
-* [Fork Incipio](https://github.com/CDJE/Incipio/wiki/Git-workflow#fork-incipio)
-* [Keep your fork up to date](https://github.com/CDJE/Incipio/wiki/Git-workflow#keep-your-fork-up-to-date)
-* [Develop](https://github.com/CDJE/Incipio/wiki/Git-workflow#develop)
-* [Submit your work](https://github.com/CDJE/Incipio/wiki/Git-workflow#submit-your-work)
-* [Fore more](https://github.com/CDJE/Incipio/wiki/Git-workflow#for-more)
-* [Sources](https://github.com/CDJE/Incipio/wiki/Git-workflow#sources)
+* [Fork Incipio](https://github.com/in6pio/Incipio/wiki/Git-workflow#fork-incipio)
+* [Keep your fork up to date](https://github.com/in6pio/Incipio/wiki/Git-workflow#keep-your-fork-up-to-date)
+* [Develop](https://github.com/in6pio/Incipio/wiki/Git-workflow#develop)
+* [Submit your work](https://github.com/in6pio/Incipio/wiki/Git-workflow#submit-your-work)
+* [Fore more](https://github.com/in6pio/Incipio/wiki/Git-workflow#for-more)
+* [Sources](https://github.com/in6pio/Incipio/wiki/Git-workflow#sources)
 
 ## Introduction
 
-You do not have the rights to directly write on the project. Hence if you wish to push some code, the best thing to do is to **fork** the project. Once done, you will have a copy of the the repository [CDJE/Incipio](https://github.com/CDJE/Incipio) to your own namespace, with write access.
+You do not have the rights to directly write on the project. Hence if you wish to push some code, the best thing to do is to **fork** the project. Once done, you will have a copy of the the repository [in6pio/Incipio](https://github.com/in6pio/Incipio) to your own namespace, with write access.
 
 On your fork, you can develop and do changes as you wish. We recommend you to do your modifications in separate branches so that you can keep the original branches up to date with the original repository.
 
@@ -17,7 +17,7 @@ If you are not used to this kind of workflow, do not worry, everything is detail
 
 ## Fork Incipio
 
-Nothing easier than that: go to https://github.com/CDJE/Incipio and then clic on the **fork** button ;)
+Nothing easier than that: go to https://github.com/in6pio/Incipio and then clic on the **fork** button ;)
 
 For more, check this [GitHub guide: forking projects](https://guides.github.com/activities/forking/).
 
@@ -36,13 +36,13 @@ origin	git@github.com:yourNameSpace/Incipio.git (fetch)
 origin	git@github.com:yourNameSpace/Incipio.git (push)
 ```
 
-Now, add the original repository to tracked repositories: `git remote add upstream git@github.com:CDJE/Incipio.git`. Now if you do `git remote -v` again you should have:
+Now, add the original repository to tracked repositories: `git remote add upstream git@github.com:in6pio/Incipio.git`. Now if you do `git remote -v` again you should have:
 
 ```
 origin	git@github.com:yourNameSpace/Incipio.git (fetch)
 origin	git@github.com:yourNameSpace/Incipio.git (push)
-upstream	git@github.com:CDJE/Incipio.git (fetch)
-upstream	git@github.com:CDJE/Incipio.git (push)
+upstream	git@github.com:in6pio/Incipio.git (fetch)
+upstream	git@github.com:in6pio/Incipio.git (push)
 ```
 
 That's it! Now, if you wish to update your repository, you can do:
@@ -54,7 +54,7 @@ Source: [GitHub: syncing a fork](https://help.github.com/articles/syncing-a-fork
 
 ## Develop
 
-It is highly recommended to use the development environment provided to develop. If you want more information on it, check [this link](https://github.com/CDJE/Incipio/tree/dev-env).
+It is highly recommended to use the development environment provided to develop. If you want more information on it, check [this link](https://github.com/in6pio/Incipio/tree/dev-env).
 
 If you wish to properly keep your fork up to date, do not touch the original branches like `master`!
 
@@ -65,7 +65,7 @@ git checkout origin/dev     # You are now on your remote branch `dev`
 git checkout -b featureName # You are now on the branch featureName
 ```
 
-Now you can start to code. Do not forget to follow the [project contributing guidelines](https://github.com/CDJE/Incipio/wiki/Hacker-guide)!
+Now you can start to code. Do not forget to follow the [project contributing guidelines](https://github.com/in6pio/Incipio/wiki/Hacker-guide)!
 
 ## Submit your work
 
@@ -97,7 +97,7 @@ And to that until the rebase is successful :)
 
 Now repush your work. You will probably need to do a force push.
 
-Good! Now you can do a **pull request** with the original repository on the `dev` branch (`CDJE:dev`) as a `base` and your fork branch as `HEAD` (`yourNameSpace:featureName`).
+Good! Now you can do a **pull request** with the original repository on the `dev` branch (`in6pio:dev`) as a `base` and your fork branch as `HEAD` (`yourNameSpace:featureName`).
 
 ## For more
 
