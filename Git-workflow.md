@@ -104,6 +104,7 @@ Good! Now you can do a **pull request** with the original repository on the `dev
 * [Learn Git with pcottle](http://pcottle.github.io/learnGitBranching/?demo)
 * [Bien utiliser `git merge` et `git rebase`](http://www.git-attitude.fr/2014/05/04/bien-utiliser-git-merge-et-rebase/)
 * [Getting solid at `git rebase` and `git merge`](https://medium.com/@porteneuve/getting-solid-at-git-rebase-vs-merge-4fa1a48c53aa)
+* [How to undo almost anything with Git](https://github.com/blog/2019-how-to-undo-almost-anything-with-git)
 
 Last be not the least, if you feel uncomfortable with Git in command lines, checkout:
 
