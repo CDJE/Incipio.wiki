@@ -2,8 +2,8 @@
 
 ## Roadmap
 
-* [Milestones](https://github.com/CDJE/Incipio/milestones)
-* [Waffle Board](https://waffle.io/CDJE/Incipio)
+* [Milestones](https://github.com/in6pio/Incipio/milestones)
+* [Waffle Board](https://waffle.io/in6pio/Incipio)
 
 ## Documentations
 
