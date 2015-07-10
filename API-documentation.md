@@ -3,16 +3,6 @@
 * [Introduction](https://github.com/CDJE/Incipio/wiki/API-documentation#introduction)
 * [Contexts](https://github.com/CDJE/Incipio/wiki/API-documentation#contexts)
 * [Filters](https://github.com/CDJE/Incipio/wiki/API-documentation#filters)
-  * [Order filters](https://github.com/CDJE/Incipio/wiki/API-documentation#order-filters)
-  * [Where filters](https://github.com/CDJE/Incipio/wiki/API-documentation#where-filters)
-    * [Boolean values](https://github.com/CDJE/Incipio/wiki/API-documentation#boolean-values)
-    * [Date values](https://github.com/CDJE/Incipio/wiki/API-documentation#date-values)
-    * [Empty values](https://github.com/CDJE/Incipio/wiki/API-documentation#empty-values)
-    * [Operators](https://github.com/CDJE/Incipio/wiki/API-documentation#operators)
-      * [and/or](https://github.com/CDJE/Incipio/wiki/API-documentation#andor)
-      * [gt(e)/lt(e)](https://github.com/CDJE/Incipio/wiki/API-documentation#gtelte)
-      * [between](https://github.com/CDJE/Incipio/wiki/API-documentation#between)
-      * [like/nlike](https://github.com/CDJE/Incipio/wiki/API-documentation#likenlike)
 * [Fields validation](https://github.com/CDJE/Incipio/wiki/API-documentation#fields-validation)
 
 ## Introduction
