@@ -117,15 +117,14 @@ Good coding!
 
 ## Sources
 
-* http://bocoup.com/weblog/git-workflows-for-successful-deployment/
-* https://www.lullabot.com/blog/article/git-best-practices-workflow-guidelines
-* http://www.codesimplicity.com/post/the-purpose-of-software/
-* http://scottchacon.com/2011/08/31/github-flow.html
-* http://nvie.com/posts/a-successful-git-branching-model/
-* http://www.kdgregory.com/index.php?page=scm.git
-* https://sandofsky.com/blog/git-workflow.html
-* http://blog.endpoint.com/2014/05/git-workflows-that-work.html
-* http://stackoverflow.com/questions/2428722/git-branch-strategy-for-small-dev-team
-* http://git-scm.com/book/en/v2/Git-Branching-Branching-Workflows
-* https://www.atlassian.com/git/tutorials/comparing-workflows/
-* http://invenio-software.org/wiki/Tools/Git/Workflow
+* [Git Workflows For Successful Deployment](http://bocoup.com/weblog/git-workflows-for-successful-deployment/) - Matt Surabian (*bocoup*) | May 07, 2015
+* [Git Best Practices: Workflow Guidelines](https://www.lullabot.com/blog/article/git-best-practices-workflow-guidelines) - Andrew Berry (*Lullabot*) | June 14, 2012
+* [GitHub Flow](http://scottchacon.com/2011/08/31/github-flow.html) - Scott Chacon | August 31, 2011
+* [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/) - Vincent Driessen | January 05, 2010
+* [Practical Git: A Workflow to Preserve Your Sanity](http://www.kdgregory.com/index.php?page=scm.git) - Keith D Gregory
+* [Understanding the Git Workflow](https://sandofsky.com/blog/git-workflow.html) - Ben Sandofsky
+* [Git Workflows That Work](http://blog.endpoint.com/2014/05/git-workflows-that-work.html) - Spencer Christensen | May 2, 2014 
+* [Git branch strategy for small dev team](http://stackoverflow.com/questions/2428722/git-branch-strategy-for-small-dev-team) - Bilal and Olga | March 11, 2010
+* [Git Branching - Branching Workflows](http://git-scm.com/book/en/v2/Git-Branching-Branching-Workflows) - Git official doc
+* [Comparing Workflows](https://www.atlassian.com/git/tutorials/comparing-workflows/) - *Atlassian*
+* [Git Workflow in Invenio](http://invenio-software.org/wiki/Tools/Git/Workflow) - *Invenio*
